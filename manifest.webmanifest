@@ -1,0 +1,11 @@
+{
+  "name": "Unruffle",
+  "short_name": "Unruffle",
+  "description": "One thing to do and words to say, for a hard parenting moment.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF6EC",
+  "theme_color": "#FFF6EC"
+}

@@ -1,0 +1,1482 @@
+{
+  "schemaVersion": 1,
+  "ages": [
+    {
+      "id": "3-6",
+      "label": "3–6"
+    },
+    {
+      "id": "7-12",
+      "label": "7–12"
+    },
+    {
+      "id": "13-17",
+      "label": "13–17"
+    }
+  ],
+  "traits": [
+    {
+      "id": "nt",
+      "label": "Neurotypical or not sure"
+    },
+    {
+      "id": "pda",
+      "label": "PDA"
+    },
+    {
+      "id": "adhd",
+      "label": "ADHD"
+    },
+    {
+      "id": "anxiety",
+      "label": "Anxiety"
+    }
+  ],
+  "behaviors": [
+    {
+      "id": "demand-refusal",
+      "label": "Won't do what's asked",
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ]
+    },
+    {
+      "id": "backtalk",
+      "label": "Backtalk",
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ]
+    },
+    {
+      "id": "meltdown",
+      "label": "Meltdown",
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ]
+    },
+    {
+      "id": "yelling",
+      "label": "Yelling",
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ]
+    },
+    {
+      "id": "anxiety-shutdown",
+      "label": "Anxious or shut down",
+      "traits": [
+        "nt",
+        "pda",
+        "anxiety"
+      ]
+    },
+    {
+      "id": "hitting",
+      "label": "Hitting",
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ]
+    },
+    {
+      "id": "sibling-fight",
+      "label": "Sibling fight",
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ]
+    },
+    {
+      "id": "breaking-things",
+      "label": "Breaking things",
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "htt-kids",
+      "title": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
+      "author": "Adele Faber and Elaine Mazlish",
+      "url": "https://www.simonandschuster.com/books/How-to-Talk-So-Kids-Will-Listen-and-Listen-So-Kids-Will-Talk/Adele-Faber/9781451663884"
+    },
+    {
+      "id": "htt-little",
+      "title": "How to Talk So Little Kids Will Listen",
+      "author": "Joanna Faber and Julie King",
+      "url": "https://www.simonandschuster.com/books/How-to-Talk-So-Little-Kids-Will-Listen/Joanna-Faber/9781501131639"
+    },
+    {
+      "id": "htt-wont",
+      "title": "How to Talk When Kids Won't Listen",
+      "author": "Joanna Faber and Julie King",
+      "url": "https://www.simonandschuster.com/books/How-To-Talk-When-Kids-Wont-Listen/Joanna-Faber/The-How-To-Talk-Series/9781982134143"
+    },
+    {
+      "id": "htt-teens",
+      "title": "How to Talk So Teens Will Listen & Listen So Teens Will Talk",
+      "author": "Adele Faber and Elaine Mazlish",
+      "url": "https://books.apple.com/us/book/id381184220"
+    },
+    {
+      "id": "siblings",
+      "title": "Siblings Without Rivalry",
+      "author": "Adele Faber and Elaine Mazlish",
+      "url": "https://wwnorton.co.uk/books/9780393063387-siblings-without-rivalry-0393b8d2-7069-40fc-bab5-f376467d0579"
+    },
+    {
+      "id": "pda-panda",
+      "title": "PANDA as a way in",
+      "author": "PDA Society",
+      "url": "https://www.pdasociety.org.uk/what-helps-guides/pda-approaches/panda-as-a-way-in/"
+    },
+    {
+      "id": "pda-distress",
+      "title": "Understanding and supporting distressed behaviours in PDAers",
+      "author": "PDA Society",
+      "url": "https://www.pdasociety.org.uk/what-helps-guides/understanding-and-supporting-distressed-behaviours-in-pdaers/"
+    },
+    {
+      "id": "pdana-declarative",
+      "title": "Declarative Language & PDA",
+      "author": "PDA North America",
+      "url": "https://pdanorthamerica.org/wp-content/uploads/2024/01/Declarative-Language-PDA.pdf"
+    },
+    {
+      "id": "cmi-adhd",
+      "title": "ADHD and Behavior Problems",
+      "author": "Caroline Miller, Child Mind Institute",
+      "url": "https://childmind.org/article/adhd-behavior-problems/"
+    },
+    {
+      "id": "cmi-emotions",
+      "title": "Helping Kids Deal With Big Emotions",
+      "author": "Child Mind Institute",
+      "url": "https://childmind.org/guide/parents-guide-to-problem-behavior/helping-kids-deal-with-big-emotions/"
+    },
+    {
+      "id": "cmi-anxiety",
+      "title": "What to Do (and Not Do) When Children Are Anxious",
+      "author": "Clark Goldstein, PhD, Child Mind Institute",
+      "url": "https://childmind.org/article/what-to-do-and-not-do-when-children-are-anxious/"
+    },
+    {
+      "id": "rcn-meltdowns",
+      "title": "Meltdowns: autistic children and teenagers",
+      "author": "Raising Children Network (Australia)",
+      "url": "https://raisingchildren.net.au/autism/development/social-emotional-development/meltdowns-autistic-children-teenagers"
+    }
+  ],
+  "cards": [
+    {
+      "id": "let-it-go",
+      "action": "Let it go for now",
+      "say": "This can wait. We're okay.",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk",
+        "meltdown",
+        "yelling"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "pda"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "safety-only",
+      "action": "Drop it unless it's about safety",
+      "say": "Never mind. That one doesn't matter today.",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "pda"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "state-a-fact",
+      "action": "State a fact instead of an order",
+      "say": "Shoes are by the door.",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda"
+      ],
+      "sourceId": "pdana-declarative"
+    },
+    {
+      "id": "wonder-aloud",
+      "action": "Wonder out loud",
+      "say": "I wonder what would make this easier.",
+      "behaviors": [
+        "demand-refusal",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "pda"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "do-it-together",
+      "action": "Share the job",
+      "say": "I'll start. Join in whenever you like.",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "pdana-declarative"
+    },
+    {
+      "id": "do-it-for-them",
+      "action": "Do it for them today",
+      "say": "I've got this one.",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "pda"
+      ],
+      "sourceId": "pdana-declarative"
+    },
+    {
+      "id": "choose-order",
+      "action": "Let them choose how or when",
+      "say": "Before your snack or after?",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "choose-time-teen",
+      "action": "Let them set the time",
+      "say": "What time works for you?",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk"
+      ],
+      "ages": [
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "write-a-note",
+      "action": "Write a note instead of saying it",
+      "say": "(On a sticky note) Hi! I live in the hamper. Love, your socks.",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "htt-kids"
+    },
+    {
+      "id": "text-it",
+      "action": "Send a text instead of saying it",
+      "say": "(Text) Trash goes out tonight. Thanks!",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-teens"
+    },
+    {
+      "id": "one-word",
+      "action": "Say it in one word",
+      "say": "Backpack.",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-kids"
+    },
+    {
+      "id": "describe-it",
+      "action": "Describe what you see",
+      "say": "I see wet towels on the bed.",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-kids"
+    },
+    {
+      "id": "give-info",
+      "action": "Give information, not blame",
+      "say": "Milk goes sour when it's left out.",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-kids"
+    },
+    {
+      "id": "silly-voice",
+      "action": "Make it silly",
+      "say": "(Robot voice) Must. Find. Shoes.",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "htt-little"
+    },
+    {
+      "id": "news-anchor",
+      "action": "Use humor",
+      "say": "Breaking news: local shoes still missing.",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "grant-the-wish",
+      "action": "Grant the wish in fantasy",
+      "say": "You wish bedtime didn't exist. We'd play all night!",
+      "behaviors": [
+        "demand-refusal",
+        "meltdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-kids"
+    },
+    {
+      "id": "name-the-feeling",
+      "action": "Name the feeling",
+      "say": "That's really disappointing.",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk",
+        "meltdown",
+        "yelling",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "htt-kids"
+    },
+    {
+      "id": "listen-small",
+      "action": "Listen and say almost nothing",
+      "say": "Oh. Mm. I see.",
+      "behaviors": [
+        "backtalk",
+        "meltdown",
+        "yelling",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "htt-kids"
+    },
+    {
+      "id": "one-clear-step",
+      "action": "Give one clear step",
+      "say": "Please put your plate in the sink.",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "adhd"
+      ],
+      "sourceId": "cmi-adhd"
+    },
+    {
+      "id": "catch-the-start",
+      "action": "Notice the good start",
+      "say": "You got started right away. That helped.",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "cmi-adhd"
+    },
+    {
+      "id": "catch-the-calm",
+      "action": "Notice the calmer voice",
+      "say": "You brought your voice down. I noticed.",
+      "behaviors": [
+        "backtalk",
+        "yelling"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "cmi-adhd"
+    },
+    {
+      "id": "skip-the-debate",
+      "action": "Stay calm and skip the debate",
+      "say": "I hear you. I'm not going to argue about it.",
+      "behaviors": [
+        "backtalk",
+        "yelling"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "cmi-emotions"
+    },
+    {
+      "id": "ignore-the-tone",
+      "action": "Ignore the tone, answer the point",
+      "say": "Sounds like the plan isn't working for you.",
+      "behaviors": [
+        "backtalk"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "cmi-emotions"
+    },
+    {
+      "id": "say-your-limit",
+      "action": "Say your limit without attacking",
+      "say": "I don't like being spoken to that way.",
+      "behaviors": [
+        "backtalk"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-kids"
+    },
+    {
+      "id": "offer-new-words",
+      "action": "Offer different words",
+      "say": "You could say, \"I'm mad about this!\"",
+      "behaviors": [
+        "backtalk",
+        "yelling"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-little"
+    },
+    {
+      "id": "ears-hurt",
+      "action": "Say what you need",
+      "say": "My ears hurt. I can listen when it's quieter.",
+      "behaviors": [
+        "yelling"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-kids"
+    },
+    {
+      "id": "teen-has-a-point",
+      "action": "Acknowledge their point",
+      "say": "You want to decide this yourself. That makes sense.",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk"
+      ],
+      "ages": [
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "htt-teens"
+    },
+    {
+      "id": "say-it-once",
+      "action": "State your expectation once",
+      "say": "I expect a text if you'll be late.",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk"
+      ],
+      "ages": [
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-teens"
+    },
+    {
+      "id": "solve-it-later",
+      "action": "Solve it together later",
+      "say": "This keeps happening. Can we trade ideas tonight?",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk",
+        "yelling",
+        "hitting",
+        "sibling-fight",
+        "breaking-things"
+      ],
+      "ages": [
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "htt-wont"
+    },
+    {
+      "id": "hear-panic",
+      "action": "Hear panic, not rudeness",
+      "say": "This feels like too much right now.",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk",
+        "yelling",
+        "hitting",
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "pda"
+      ],
+      "sourceId": "pda-distress"
+    },
+    {
+      "id": "slow-and-low",
+      "action": "Slow down and lower your voice",
+      "say": "I'm right here. There's no rush.",
+      "behaviors": [
+        "backtalk",
+        "meltdown",
+        "yelling",
+        "anxiety-shutdown",
+        "hitting",
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "quiet-company",
+      "action": "Stay near and stay quiet",
+      "say": "I'm here. You don't have to talk.",
+      "behaviors": [
+        "meltdown",
+        "anxiety-shutdown",
+        "yelling"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "pda-distress"
+    },
+    {
+      "id": "calm-spot",
+      "action": "Offer a calm place",
+      "say": "Your quiet spot is free. No one will bother you.",
+      "behaviors": [
+        "meltdown",
+        "yelling",
+        "anxiety-shutdown",
+        "hitting",
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "pda-distress"
+    },
+    {
+      "id": "talk-later",
+      "action": "Save the talk for later",
+      "say": "We'll talk when this has passed.",
+      "behaviors": [
+        "meltdown",
+        "yelling",
+        "hitting",
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "cmi-emotions"
+    },
+    {
+      "id": "kind-no",
+      "action": "Keep the no, stay kind",
+      "say": "The answer is still no, and I'm staying with you.",
+      "behaviors": [
+        "meltdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "cmi-emotions"
+    },
+    {
+      "id": "draw-the-mad",
+      "action": "Put the feeling on paper",
+      "say": "Show me how mad. Draw it big.",
+      "behaviors": [
+        "meltdown",
+        "yelling",
+        "hitting"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-little"
+    },
+    {
+      "id": "dim-and-hush",
+      "action": "Turn down the lights and noise",
+      "say": "I'm making it quieter in here.",
+      "behaviors": [
+        "meltdown",
+        "anxiety-shutdown",
+        "yelling"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "rcn-meltdowns"
+    },
+    {
+      "id": "cancel-next",
+      "action": "Cancel the next thing",
+      "say": "Nothing else has to happen today.",
+      "behaviors": [
+        "meltdown",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "pda"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "wait-longer",
+      "action": "Wait longer than feels natural",
+      "say": "Take your time.",
+      "behaviors": [
+        "demand-refusal",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "shift-attention",
+      "action": "Shift the attention",
+      "say": "Want to see something funny?",
+      "behaviors": [
+        "meltdown",
+        "yelling"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "pda"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "breathe-visibly",
+      "action": "Breathe where they can see you",
+      "say": "I'm taking a slow breath. Join me if you like.",
+      "behaviors": [
+        "meltdown",
+        "yelling",
+        "anxiety-shutdown",
+        "hitting"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "fear-is-real",
+      "action": "Take the fear seriously without agreeing",
+      "say": "You're scared. I'll help you get through it.",
+      "behaviors": [
+        "demand-refusal",
+        "meltdown",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "anxiety"
+      ],
+      "sourceId": "cmi-anxiety"
+    },
+    {
+      "id": "confidence-not-promises",
+      "action": "Show confidence, skip the promises",
+      "say": "This is hard, and I think you can handle it.",
+      "behaviors": [
+        "demand-refusal",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "anxiety"
+      ],
+      "sourceId": "cmi-anxiety"
+    },
+    {
+      "id": "open-question",
+      "action": "Ask an open question",
+      "say": "How are you feeling about tomorrow?",
+      "behaviors": [
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "anxiety"
+      ],
+      "sourceId": "cmi-anxiety"
+    },
+    {
+      "id": "tiny-step",
+      "action": "Pick the smallest brave step",
+      "say": "Let's just walk to the door.",
+      "behaviors": [
+        "demand-refusal",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "anxiety"
+      ],
+      "sourceId": "cmi-anxiety"
+    },
+    {
+      "id": "tiny-step-teen",
+      "action": "Pick the smallest brave step",
+      "say": "What if you go for ten minutes, then text me?",
+      "behaviors": [
+        "demand-refusal",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "13-17"
+      ],
+      "traits": [
+        "anxiety"
+      ],
+      "sourceId": "cmi-anxiety"
+    },
+    {
+      "id": "plan-the-worry",
+      "action": "Make a plan for the worry",
+      "say": "If that did happen, what could we do?",
+      "behaviors": [
+        "meltdown",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "anxiety"
+      ],
+      "sourceId": "cmi-anxiety"
+    },
+    {
+      "id": "shorten-the-wait",
+      "action": "Shorten the wait",
+      "say": "We'll talk about it right before we go.",
+      "behaviors": [
+        "demand-refusal",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "anxiety"
+      ],
+      "sourceId": "cmi-anxiety"
+    },
+    {
+      "id": "show-your-nerves",
+      "action": "Show how you handle nerves",
+      "say": "I get nervous too. I slow down my breathing.",
+      "behaviors": [
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "anxiety"
+      ],
+      "sourceId": "cmi-anxiety"
+    },
+    {
+      "id": "block-the-hit",
+      "action": "Block the hit, gently and firmly",
+      "say": "I won't let you hit.",
+      "behaviors": [
+        "hitting"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "htt-little"
+    },
+    {
+      "id": "give-space",
+      "action": "Step back and give space",
+      "say": "I'm stepping back. I'm still here.",
+      "behaviors": [
+        "meltdown",
+        "yelling",
+        "hitting",
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "rcn-meltdowns"
+    },
+    {
+      "id": "clear-the-room",
+      "action": "Move everyone else out",
+      "say": "Everyone to the kitchen with me, please.",
+      "behaviors": [
+        "meltdown",
+        "hitting",
+        "sibling-fight",
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "rcn-meltdowns"
+    },
+    {
+      "id": "hurt-child-first",
+      "action": "Look after the hurt child first",
+      "say": "Ouch, that hurt. Let's get some ice.",
+      "behaviors": [
+        "hitting",
+        "sibling-fight"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "siblings"
+    },
+    {
+      "id": "safe-target",
+      "action": "Give the anger somewhere to go",
+      "say": "People aren't for hitting. Show the pillow how mad you are.",
+      "behaviors": [
+        "hitting",
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-little"
+    },
+    {
+      "id": "make-it-right",
+      "action": "Help them make it right",
+      "say": "What might help them feel better?",
+      "behaviors": [
+        "hitting",
+        "sibling-fight"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-wont"
+    },
+    {
+      "id": "repair",
+      "action": "Reconnect without shame",
+      "say": "That was rough. We're okay.",
+      "behaviors": [
+        "meltdown",
+        "yelling",
+        "hitting",
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd",
+        "anxiety"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "small-and-soon",
+      "action": "Keep any consequence small and immediate",
+      "say": "The blocks are going away for now.",
+      "behaviors": [
+        "hitting",
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "cmi-emotions"
+    },
+    {
+      "id": "describe-the-fight",
+      "action": "Describe the fight, don't judge it",
+      "say": "Two kids, one controller. That's a tough one.",
+      "behaviors": [
+        "sibling-fight"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "siblings"
+    },
+    {
+      "id": "trust-them",
+      "action": "Trust them to work it out",
+      "say": "I think you two can find something that's fair.",
+      "behaviors": [
+        "sibling-fight"
+      ],
+      "ages": [
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "siblings"
+    },
+    {
+      "id": "cool-off-apart",
+      "action": "Separate to cool off",
+      "say": "Too heated. You in here, you in there.",
+      "behaviors": [
+        "sibling-fight"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "siblings"
+    },
+    {
+      "id": "both-sides",
+      "action": "Say each side out loud",
+      "say": "You want a turn. You're not finished yet.",
+      "behaviors": [
+        "sibling-fight"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "siblings"
+    },
+    {
+      "id": "no-comparing",
+      "action": "Leave the other child out of it",
+      "say": "Let's talk about just you and what you need.",
+      "behaviors": [
+        "sibling-fight"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "siblings"
+    },
+    {
+      "id": "skip-who-started",
+      "action": "Skip who started it",
+      "say": "I'm not asking who started it. What does each of you need?",
+      "behaviors": [
+        "sibling-fight"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "siblings"
+    },
+    {
+      "id": "no-forced-sharing",
+      "action": "Let some things stay unshared",
+      "say": "That one's yours. You don't have to share it.",
+      "behaviors": [
+        "sibling-fight"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "pda"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "describe-the-damage",
+      "action": "Describe the damage, not the child",
+      "say": "The lamp is broken. There's glass on the floor.",
+      "behaviors": [
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-kids"
+    },
+    {
+      "id": "move-breakables",
+      "action": "Quietly move the breakables",
+      "say": "I'm just moving these.",
+      "behaviors": [
+        "meltdown",
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "rcn-meltdowns"
+    },
+    {
+      "id": "just-a-thing",
+      "action": "Let the object go",
+      "say": "It's just a thing. You matter more.",
+      "behaviors": [
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "pda"
+      ],
+      "sourceId": "pda-panda"
+    },
+    {
+      "id": "their-fix",
+      "action": "Put them in charge of the fix",
+      "say": "What do we need to clean this up?",
+      "behaviors": [
+        "breaking-things"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "htt-kids"
+    }
+  ]
+}
