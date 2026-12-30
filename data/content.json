@@ -442,7 +442,8 @@
       ],
       "traits": [
         "nt",
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "htt-kids"
     },
@@ -460,7 +461,8 @@
       ],
       "traits": [
         "nt",
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "htt-kids"
     },
@@ -535,7 +537,8 @@
       "traits": [
         "nt",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "htt-kids"
     },
@@ -558,7 +561,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "htt-kids"
     },
@@ -575,7 +579,8 @@
         "13-17"
       ],
       "traits": [
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "cmi-adhd"
     },
@@ -593,7 +598,8 @@
       ],
       "traits": [
         "nt",
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "cmi-adhd"
     },
@@ -612,7 +618,8 @@
       ],
       "traits": [
         "nt",
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "cmi-adhd"
     },
@@ -722,7 +729,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "htt-teens"
     },
@@ -763,7 +771,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "htt-wont"
     },
@@ -809,7 +818,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "pda-panda"
     },
@@ -831,7 +841,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "pda-distress"
     },
@@ -876,7 +887,8 @@
       ],
       "traits": [
         "nt",
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "cmi-emotions"
     },
@@ -1014,7 +1026,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "pda-panda"
     },
@@ -1053,7 +1066,8 @@
       ],
       "traits": [
         "nt",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "cmi-anxiety"
     },
@@ -1088,7 +1102,8 @@
         "7-12"
       ],
       "traits": [
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "cmi-anxiety"
     },
@@ -1104,7 +1119,8 @@
         "13-17"
       ],
       "traits": [
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "cmi-anxiety"
     },
@@ -1299,7 +1315,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "pda-panda"
     },
