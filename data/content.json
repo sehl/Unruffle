@@ -30,6 +30,10 @@
     {
       "id": "anxiety",
       "label": "Anxiety"
+    },
+    {
+      "id": "rsd",
+      "label": "RSD"
     }
   ],
   "behaviors": [
@@ -40,7 +44,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ]
     },
     {
@@ -49,7 +54,8 @@
       "traits": [
         "nt",
         "pda",
-        "adhd"
+        "adhd",
+        "rsd"
       ]
     },
     {
@@ -59,7 +65,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ]
     },
     {
@@ -68,7 +75,8 @@
       "traits": [
         "nt",
         "pda",
-        "adhd"
+        "adhd",
+        "rsd"
       ]
     },
     {
@@ -77,7 +85,8 @@
       "traits": [
         "nt",
         "pda",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ]
     },
     {
@@ -180,6 +189,42 @@
       "title": "Meltdowns: autistic children and teenagers",
       "author": "Raising Children Network (Australia)",
       "url": "https://raisingchildren.net.au/autism/development/social-emotional-development/meltdowns-autistic-children-teenagers"
+    },
+    {
+      "id": "tp-rsd",
+      "title": "Rejection Sensitive Dysphoria and ADHD: What Parents Need to Know",
+      "author": "Anne Marie Kirsten, Today's Parent",
+      "url": "https://www.todaysparent.com/kids/rejection-sensitive-dysphoria-and-adhd-what-parents-need-to-know/"
+    },
+    {
+      "id": "he-rsd",
+      "title": "ADHD & RSD — How to Help Children with Rejection Sensitive Dysphoria",
+      "author": "Nicole Day, He's Extraordinary",
+      "url": "https://hes-extraordinary.com/rejection-sensitive-dysphoria"
+    },
+    {
+      "id": "add-rsd-talk",
+      "title": "The Secret to Communicating with Rejection-Sensitive Kids",
+      "author": "Miranda Jay, ADDitude",
+      "url": "https://www.additudemag.com/nonviolent-communication-adhd-behavior-child/"
+    },
+    {
+      "id": "add-rsd-teens",
+      "title": "How RSD Warps Perceptions: Help for Highly Sensitive Teens",
+      "author": "Sharon Saline, Psy.D., ADDitude",
+      "url": "https://www.additudemag.com/highly-sensitive-teenager-rsd/"
+    },
+    {
+      "id": "cmi-rejection",
+      "title": "How to Help Kids Deal With Rejection",
+      "author": "Katherine Prudente, Child Mind Institute",
+      "url": "https://childmind.org/article/how-to-help-kids-deal-with-rejection/"
+    },
+    {
+      "id": "cmi-criticism",
+      "title": "How to Help Kids Deal With Criticism",
+      "author": "Molly Hagan, Child Mind Institute",
+      "url": "https://childmind.org/article/how-to-help-kids-deal-with-criticism/"
     }
   ],
   "cards": [
@@ -397,7 +442,8 @@
       ],
       "traits": [
         "nt",
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "htt-kids"
     },
@@ -415,7 +461,8 @@
       ],
       "traits": [
         "nt",
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "htt-kids"
     },
@@ -490,7 +537,8 @@
       "traits": [
         "nt",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "htt-kids"
     },
@@ -513,7 +561,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "htt-kids"
     },
@@ -530,7 +579,8 @@
         "13-17"
       ],
       "traits": [
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "cmi-adhd"
     },
@@ -548,7 +598,8 @@
       ],
       "traits": [
         "nt",
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "cmi-adhd"
     },
@@ -567,7 +618,8 @@
       ],
       "traits": [
         "nt",
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "cmi-adhd"
     },
@@ -677,7 +729,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "htt-teens"
     },
@@ -718,7 +771,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "htt-wont"
     },
@@ -764,7 +818,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "pda-panda"
     },
@@ -786,7 +841,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "pda-distress"
     },
@@ -831,7 +887,8 @@
       ],
       "traits": [
         "nt",
-        "adhd"
+        "adhd",
+        "rsd"
       ],
       "sourceId": "cmi-emotions"
     },
@@ -969,7 +1026,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "pda-panda"
     },
@@ -1008,7 +1066,8 @@
       ],
       "traits": [
         "nt",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "cmi-anxiety"
     },
@@ -1043,7 +1102,8 @@
         "7-12"
       ],
       "traits": [
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "cmi-anxiety"
     },
@@ -1059,7 +1119,8 @@
         "13-17"
       ],
       "traits": [
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "cmi-anxiety"
     },
@@ -1254,7 +1315,8 @@
         "nt",
         "pda",
         "adhd",
-        "anxiety"
+        "anxiety",
+        "rsd"
       ],
       "sourceId": "pda-panda"
     },
@@ -1477,6 +1539,315 @@
         "adhd"
       ],
       "sourceId": "htt-kids"
+    },
+    {
+      "id": "rsd-believe-the-hurt",
+      "action": "Believe the hurt, even if it looks small",
+      "say": "That really stung. I believe you.",
+      "behaviors": [
+        "backtalk",
+        "meltdown",
+        "yelling",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "tp-rsd"
+    },
+    {
+      "id": "rsd-hurt-makes-sense",
+      "action": "Leave out \"you're too sensitive\"",
+      "say": "It makes sense that this hurts.",
+      "behaviors": [
+        "meltdown",
+        "yelling",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "he-rsd"
+    },
+    {
+      "id": "rsd-say-what-you-see",
+      "action": "Say what you see, not who they are",
+      "say": "The dishes are still on the table.",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "add-rsd-talk"
+    },
+    {
+      "id": "rsd-one-small-ask",
+      "action": "Ask for one small, clear thing",
+      "say": "Could you bring me your plate?",
+      "behaviors": [
+        "demand-refusal"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "add-rsd-talk"
+    },
+    {
+      "id": "rsd-start-with-i",
+      "action": "Start with \"I,\" not \"you\"",
+      "say": "I'm worried we'll be late. Can we head out together?",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "add-rsd-talk"
+    },
+    {
+      "id": "rsd-say-it-back",
+      "action": "Say back what you heard",
+      "say": "It felt like I was picking on you. Did I get that right?",
+      "behaviors": [
+        "backtalk",
+        "yelling",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "add-rsd-talk"
+    },
+    {
+      "id": "rsd-where-stuck",
+      "action": "Ask where they got stuck, not why",
+      "say": "Which part is the tricky bit?",
+      "behaviors": [
+        "demand-refusal",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "he-rsd"
+    },
+    {
+      "id": "rsd-mistakes-are-safe",
+      "action": "Make mistakes feel safe",
+      "say": "It's okay if it goes wrong. We can try again.",
+      "behaviors": [
+        "demand-refusal",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "cmi-rejection"
+    },
+    {
+      "id": "rsd-comfort-first",
+      "action": "Comfort first, fix later",
+      "say": "I'm sorry that happened. Want some company?",
+      "behaviors": [
+        "meltdown",
+        "yelling",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "cmi-rejection"
+    },
+    {
+      "id": "rsd-correct-kindly",
+      "action": "Correct the action, not the child",
+      "say": "This one thing needs to change. You and I are fine.",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk",
+        "yelling"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "tp-rsd"
+    },
+    {
+      "id": "rsd-use-a-signal",
+      "action": "Let a signal replace words",
+      "say": "Thumbs down means \"too much.\" No talking needed.",
+      "behaviors": [
+        "meltdown",
+        "yelling",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "he-rsd"
+    },
+    {
+      "id": "rsd-wait-for-calm",
+      "action": "Wait for calm before talking it through",
+      "say": "We don't have to sort this out right now.",
+      "behaviors": [
+        "backtalk",
+        "meltdown",
+        "yelling"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "cmi-criticism"
+    },
+    {
+      "id": "rsd-start-with-good",
+      "action": "Start with what went right",
+      "say": "You did the hard part. There's one thing left to fix.",
+      "behaviors": [
+        "demand-refusal",
+        "backtalk"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "he-rsd"
+    },
+    {
+      "id": "rsd-stay-through-it",
+      "action": "Show that you're staying",
+      "say": "This feeling is huge. I'm with you until it passes.",
+      "behaviors": [
+        "meltdown",
+        "yelling",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "tp-rsd"
+    },
+    {
+      "id": "rsd-another-view",
+      "action": "Agree it hurt, then ask a question",
+      "say": "That hurt. Could anything else explain it?",
+      "behaviors": [
+        "backtalk",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "add-rsd-teens"
+    },
+    {
+      "id": "rsd-some-distance",
+      "action": "Suggest some distance",
+      "say": "Want to walk around the block, then come back to this?",
+      "behaviors": [
+        "backtalk",
+        "meltdown",
+        "yelling"
+      ],
+      "ages": [
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "add-rsd-teens"
+    },
+    {
+      "id": "rsd-deep-feelings",
+      "action": "Say that deep feelings aren't wrong",
+      "say": "Feeling things this strongly isn't a flaw.",
+      "behaviors": [
+        "meltdown",
+        "anxiety-shutdown"
+      ],
+      "ages": [
+        "13-17"
+      ],
+      "traits": [
+        "rsd"
+      ],
+      "sourceId": "add-rsd-teens"
     }
   ]
 }
