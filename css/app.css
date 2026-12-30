@@ -85,7 +85,7 @@ a { color: var(--teal); }
 .choice { min-height: 72px; }
 .grid .choice { min-height: 104px; }
 [data-behavior="meltdown"], [data-behavior="yelling"], [data-behavior="anxiety-shutdown"] { background: var(--butter); }
-[data-behavior="hitting"], [data-behavior="sibling-fight"], [data-behavior="breaking-things"] { background: var(--coral); }
+[data-behavior="hitting"], [data-behavior="sibling-fight"], [data-behavior="breaking-things"], [data-behavior="out-of-control"] { background: var(--coral); }
 @media (min-width: 700px) { .grid { grid-template-columns: repeat(auto-fit, minmax(max(8.5rem, (100% - 48px) / 4), 1fr)); } }
 
 .links { display: flex; justify-content: center; gap: 24px; margin: 16px 0 0; }

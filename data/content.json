@@ -115,6 +115,15 @@
         "pda",
         "adhd"
       ]
+    },
+    {
+      "id": "out-of-control",
+      "label": "Out of control",
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ]
     }
   ],
   "sources": [
@@ -171,6 +180,60 @@
       "title": "ADHD and Behavior Problems",
       "author": "Caroline Miller, Child Mind Institute",
       "url": "https://childmind.org/article/adhd-behavior-problems/"
+    },
+    {
+      "id": "s4l-dysregulation",
+      "title": "Parenting Through Emotional Dysregulation",
+      "author": "Strong4Life, Children's Healthcare of Atlanta",
+      "url": "https://www.strong4life.com/en/emotional-wellness/coping/parenting-through-emotional-dysregulation"
+    },
+    {
+      "id": "cmi-calm",
+      "title": "How to Help Children Calm Down",
+      "author": "Caroline Miller, Child Mind Institute",
+      "url": "https://childmind.org/article/how-to-help-children-calm-down/"
+    },
+    {
+      "id": "cmi-coregulation",
+      "title": "What Is Co-Regulation?",
+      "author": "Molly Hagan, Child Mind Institute",
+      "url": "https://childmind.org/article/what-is-co-regulation/"
+    },
+    {
+      "id": "chadd-calm",
+      "title": "From Meltdowns to Calm: Helping Children and Teens with Emotional Regulation",
+      "author": "Joyce Cooper-Kahn, PhD, CHADD",
+      "url": "https://chadd.org/attention-article/from-meltdowns-to-calm-helping-children-and-teens-with-emotional-regulation/"
+    },
+    {
+      "id": "rcn-fights",
+      "title": "How to handle sibling fights: steps & tips for parents",
+      "author": "Raising Children Network (Australia)",
+      "url": "https://raisingchildren.net.au/school-age/family-life/siblings/handling-fights"
+    },
+    {
+      "id": "rcn-teen-fights",
+      "title": "Sibling fighting: pre-teens and teenagers",
+      "author": "Raising Children Network (Australia)",
+      "url": "https://raisingchildren.net.au/teens/family-life/siblings/sibling-fighting"
+    },
+    {
+      "id": "rcn-rough-play",
+      "title": "Rough-and-tumble play: a guide",
+      "author": "Raising Children Network (Australia)",
+      "url": "https://raisingchildren.net.au/preschoolers/play-learning/active-play/rough-play-guide"
+    },
+    {
+      "id": "jon-calming",
+      "title": "Sensory Calming",
+      "author": "Just One Norfolk, NHS",
+      "url": "https://justonenorfolk.nhs.uk/occupational-therapy-for-parents-carers/sensory-regulation/sensory-calming"
+    },
+    {
+      "id": "gateshead-sensory",
+      "title": "Sensory Regulation Advice",
+      "author": "Gateshead Health NHS Foundation Trust",
+      "url": "https://www.gatesheadhealth.nhs.uk/resources/sensory-regulation-advice/"
     },
     {
       "id": "cmi-emotions",
@@ -1176,6 +1239,442 @@
         "anxiety"
       ],
       "sourceId": "cmi-anxiety"
+    },
+    {
+      "id": "ooc-calm-yourself-first",
+      "action": "Loosen your jaw. Take three slow breaths.",
+      "say": "(To yourself) They can't hear me yet. I go first.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "s4l-dysregulation"
+    },
+    {
+      "id": "ooc-stop-reasoning",
+      "action": "Stop reasoning. It can't get through yet.",
+      "say": "We'll talk later. Right now I'm just here.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "cmi-calm"
+    },
+    {
+      "id": "ooc-go-to-them",
+      "action": "Walk over and get down to eye level",
+      "say": "Hey. I'm right here.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "cmi-coregulation"
+    },
+    {
+      "id": "ooc-quieter-than-them",
+      "action": "Speak more quietly than they are",
+      "say": "(Almost a whisper) Time to stop.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "chadd-calm"
+    },
+    {
+      "id": "ooc-few-words",
+      "action": "Use only a few words",
+      "say": "Stop. Bodies apart.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "chadd-calm"
+    },
+    {
+      "id": "ooc-step-between",
+      "action": "Step in and move them apart",
+      "say": "I'm moving you apart so nobody gets hurt.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "rcn-fights"
+    },
+    {
+      "id": "ooc-separate-spots",
+      "action": "Give each child a different spot",
+      "say": "You take the kitchen. You take the couch.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "rcn-fights"
+    },
+    {
+      "id": "ooc-teen-break",
+      "action": "Call a break before solving anything",
+      "say": "Let's all take a break from each other.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "rcn-teen-fights"
+    },
+    {
+      "id": "ooc-lead-one-away",
+      "action": "Lead the other child away instead",
+      "say": "Come with me. Let's give them some room.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "rcn-meltdowns"
+    },
+    {
+      "id": "ooc-still-fun",
+      "action": "Check their faces. Is it still fun?",
+      "say": "Pause. Is everyone still having fun?",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "rcn-rough-play"
+    },
+    {
+      "id": "ooc-push-the-wall",
+      "action": "Give their muscles a job",
+      "say": "I bet this wall is too strong to push over.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "jon-calming"
+    },
+    {
+      "id": "ooc-crash-pile",
+      "action": "Give them something soft to crash into",
+      "say": "Crash on the cushions, not on each other.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "gateshead-sensory"
+    },
+    {
+      "id": "ooc-kick-a-ball",
+      "action": "Swap the wrestling for a ball and a wall",
+      "say": "The ball's outside if you want to kick it hard.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "gateshead-sensory"
+    },
+    {
+      "id": "ooc-slow-song",
+      "action": "Sing and rock, slower each time",
+      "say": "(Singing) Row, row, row your boat...",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "jon-calming"
+    },
+    {
+      "id": "ooc-crunchy-snack",
+      "action": "Put out something crunchy",
+      "say": "Snacks are on the table if you want to sit.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "jon-calming"
+    },
+    {
+      "id": "ooc-clear-hazards",
+      "action": "Move anything that could hurt someone",
+      "say": "I'm getting this out of the way.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "s4l-dysregulation"
+    },
+    {
+      "id": "ooc-hug-or-space",
+      "action": "Offer a hug or some space",
+      "say": "Hug, or some space?",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "s4l-dysregulation"
+    },
+    {
+      "id": "ooc-quiet-the-room",
+      "action": "Turn off the noise and dim the lights",
+      "say": "I'm turning things down for a bit.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "rcn-meltdowns"
+    },
+    {
+      "id": "ooc-one-minute-away",
+      "action": "Once they're safe and apart, take a minute",
+      "say": "I need one minute. I'm coming right back.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "s4l-dysregulation"
+    },
+    {
+      "id": "ooc-swap-adults",
+      "action": "Ask another adult to take over",
+      "say": "I need a break. Can you step in?",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "rcn-fights"
+    },
+    {
+      "id": "ooc-notice-one-breath",
+      "action": "Notice the first sign of calm",
+      "say": "You took a breath. I saw that.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "adhd"
+      ],
+      "sourceId": "cmi-calm"
+    },
+    {
+      "id": "ooc-rest-before-talk",
+      "action": "Wait at least 30 minutes to talk about it",
+      "say": "No talking needed yet. Let's just rest.",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "rcn-meltdowns"
+    },
+    {
+      "id": "ooc-next-time-plan",
+      "action": "Afterward, look back without blame",
+      "say": "Things got really wild. What could help next time?",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "7-12",
+        "13-17"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "s4l-dysregulation"
+    },
+    {
+      "id": "ooc-rough-play-rules",
+      "action": "Later, agree on rules for rough play",
+      "say": "What should our wrestling rules be?",
+      "behaviors": [
+        "out-of-control"
+      ],
+      "ages": [
+        "3-6",
+        "7-12"
+      ],
+      "traits": [
+        "nt",
+        "pda",
+        "adhd"
+      ],
+      "sourceId": "rcn-rough-play"
     },
     {
       "id": "block-the-hit",
