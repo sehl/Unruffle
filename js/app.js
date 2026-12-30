@@ -3,7 +3,7 @@ import {
   MAX_ACTION, MAX_SAY, listCards, deleteCard, putCards, readBackup, planImport, exportCards,
 } from './mycards.js';
 
-const VERSION = '1.1.0'; // Keep the same as VERSION in sw.js.
+const VERSION = '1.1.1'; // Keep the same as VERSION in sw.js.
 const BEAT_MS = 900;
 const BEATS = 4; // per side of the box
 const SIDE_MS = BEAT_MS * BEATS;
