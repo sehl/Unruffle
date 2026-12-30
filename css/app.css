@@ -109,7 +109,6 @@ a { color: var(--teal); }
 .bar.tall { position: static; }
 .row { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; }
 .row > .btn { flex: 1 1 5rem; min-width: min-content; }
-.position { margin: 0; font-size: calc(15 * var(--px)); color: var(--soft-cocoa); text-align: center; }
 
 /* Breathe */
 .breathe {
@@ -123,9 +122,16 @@ a { color: var(--teal); }
   -webkit-user-select: none;
   user-select: none;
 }
-.stage { width: min(72vw, 45vh, 320px); aspect-ratio: 1; }
-.circle { width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle, var(--peach), var(--coral)); transform: scale(0.45); }
-.step { font-size: calc(22 * var(--px)); margin: 0; }
+.stage { display: grid; place-items: center; width: min(80vw, 50vh, 340px); }
+.stage > * { grid-area: 1 / 1; }
+.box { width: 100%; }
+.track { fill: none; stroke: var(--peach); stroke-width: 12; stroke-linejoin: round; }
+.trail { stroke: var(--coral); stroke-width: 12; stroke-linecap: round; }
+.beat { fill: var(--soft-cocoa); transform-box: fill-box; transform-origin: center; }
+.beat.on { fill: var(--cocoa); transform: scale(1.7); }
+.dot { fill: var(--white); stroke: var(--cocoa); stroke-width: 5; }
+.step { max-width: 76%; font-size: calc(22 * var(--px)); margin: 0; }
+@media (prefers-reduced-motion: no-preference) { .beat { transition: transform 200ms ease-out; } }
 .ready {
   min-height: 48px;
   padding: 8px 16px;

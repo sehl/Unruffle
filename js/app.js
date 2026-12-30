@@ -3,9 +3,11 @@ import {
   MAX_ACTION, MAX_SAY, listCards, deleteCard, putCards, readBackup, planImport, exportCards,
 } from './mycards.js';
 
-const VERSION = '1.0.0'; // Keep the same as VERSION in sw.js.
-const PHASE_MS = 4000;
-const LOCKED_MS = PHASE_MS * 4 * 2;
+const VERSION = '1.1.0'; // Keep the same as VERSION in sw.js.
+const BEAT_MS = 900;
+const BEATS = 4; // per side of the box
+const SIDE_MS = BEAT_MS * BEATS;
+const LOCKED_MS = SIDE_MS * 4 * 2; // two trips around the box
 const PHASES = ['Breathe in', 'Hold', 'Breathe out', 'Hold'];
 
 const root = document.getElementById('app');
@@ -119,34 +121,76 @@ function render() {
 
 // ---------- Breathe ----------
 
+// Corners in the order they are reached: up the left side to breathe in, across
+// the top to hold, down the right side to breathe out, back along the bottom.
+const CORNERS = [[30, 270], [30, 30], [270, 30], [270, 270]];
+
+function svg(tag, props, ...children) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [name, value] of Object.entries(props)) node.setAttribute(name, value);
+  node.append(...children);
+  return node;
+}
+
+function breathingBox() {
+  const along = (side, part) => {
+    const [x1, y1] = CORNERS[side];
+    const [x2, y2] = CORNERS[(side + 1) % 4];
+    return [x1 + (x2 - x1) * part, y1 + (y2 - y1) * part];
+  };
+  const sides = CORNERS.map(([x, y]) => svg('line', { class: 'trail', x1: x, y1: y, x2: x, y2: y }));
+  const beats = CORNERS.map((_, side) => Array.from({ length: BEATS }, (__, beat) => {
+    const [cx, cy] = along(side, (beat + 0.5) / BEATS);
+    return svg('circle', { class: 'beat', cx, cy, r: 6 });
+  }));
+  const dot = svg('circle', { class: 'dot', r: 14 });
+  const node = svg('svg', { class: 'box', viewBox: '0 0 300 300', 'aria-hidden': 'true' },
+    svg('rect', { class: 'track', x: 30, y: 30, width: 240, height: 240 }), ...sides, ...beats.flat(), dot);
+
+  // `side` is 0 to 3 and `part` is how far along it, from 0 to 1.
+  function draw(side, part, reduced) {
+    sides.forEach((line, i) => {
+      const drawn = i < side ? 1 : i > side ? 0 : part;
+      const [x, y] = along(i, reduced ? 1 : drawn);
+      line.setAttribute('x2', x);
+      line.setAttribute('y2', y);
+      // With reduced motion each side fades in and nothing travels.
+      line.style.opacity = reduced ? drawn : Number(drawn > 0);
+    });
+    beats.forEach((marks, i) => marks.forEach((mark, beat) =>
+      mark.classList.toggle('on', i < side || (i === side && part * BEATS >= beat + (reduced ? 0 : 0.5)))));
+    const [x, y] = along(side, part);
+    dot.setAttribute('cx', x);
+    dot.setAttribute('cy', y);
+    dot.style.display = reduced ? 'none' : '';
+  }
+  return { node, draw };
+}
+
 function breathe() {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const circle = el('div', { class: 'circle', 'aria-hidden': 'true' });
+  const box = breathingBox();
   const step = el('p', { class: 'step', 'aria-live': 'polite' }, PHASES[0]);
   const ready = el('button', { type: 'button', class: 'ready' }, 'Tap when you’re ready');
   const started = performance.now();
   let frame;
   let done = false;
 
-  show('breathe', [heading('Breathe…'), el('div', { class: 'stage' }, circle), step, ready]);
+  show('breathe', [heading('Breathe…'), el('div', { class: 'stage' }, box.node, step), ready]);
   ready.disabled = true;
 
   function tick(now) {
     const elapsed = Math.max(0, now - started);
-    const phase = Math.floor(elapsed / PHASE_MS) % 4;
-    const part = (elapsed % PHASE_MS) / PHASE_MS;
-    const eased = (1 - Math.cos(Math.PI * part)) / 2;
-    const size = [eased, 1, 1 - eased, 0][phase];
-    circle.style.transform = reduced.matches ? 'scale(0.8)' : `scale(${0.45 + 0.55 * size})`;
-    circle.style.opacity = reduced.matches ? 0.3 + 0.7 * size : 1;
-    if (step.textContent !== PHASES[phase]) step.textContent = PHASES[phase];
+    const side = Math.floor(elapsed / SIDE_MS) % 4;
+    box.draw(side, (elapsed % SIDE_MS) / SIDE_MS, reduced.matches);
+    if (step.textContent !== PHASES[side]) step.textContent = PHASES[side];
     if (ready.disabled && elapsed >= LOCKED_MS) {
       ready.disabled = false;
       ready.classList.add('shown');
     }
     frame = requestAnimationFrame(tick);
   }
-  frame = requestAnimationFrame(tick);
+  tick(started);
 
   document.addEventListener('click', async function finish() {
     if (done || performance.now() - started < LOCKED_MS) return;
@@ -225,28 +269,30 @@ function resultScreen(behavior, age, trait) {
     search = { key, cards: shuffle(matches, [lastShown, lastOpened]), index: 0 };
     lastOpened = search.cards[0]?.id;
   }
-  const position = el('p', { class: 'position' });
   const holder = el('div', { class: 'holder', 'aria-live': 'polite' });
 
   function showCard() {
     const card = search.cards[search.index];
     lastShown = card.id;
-    position.textContent = `${search.index + 1} of ${search.cards.length}`;
     holder.replaceChildren(cardView(card));
   }
-  function move(by) {
-    search.index = (search.index + by + search.cards.length) % search.cards.length;
+  function showAnother() {
+    search.index += 1;
+    // Once every card has been shown, carry on with a fresh shuffle.
+    if (search.index === search.cards.length) {
+      search.cards = shuffle(search.cards, [lastShown]);
+      search.index = 0;
+    }
     showCard();
     scrollTo(0, 0);
   }
 
   showCard();
   show('result', [holder], [
-    el('div', { class: 'row pager' },
-      button('Previous', () => move(-1), 'plain'), position, button('Next', () => move(1), 'primary')),
+    button('Show another', showAnother, 'primary'),
     stepButtons(),
   ]);
-  onSwipe(root.querySelector('main'), move);
+  onSwipe(root.querySelector('main'), showAnother);
 }
 
 function cardView(card) {
@@ -261,7 +307,7 @@ function cardView(card) {
 const outside = (url, label) =>
   el('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, label);
 
-function onSwipe(area, move) {
+function onSwipe(area, action) {
   let start = null;
   area.addEventListener('touchstart', (event) => {
     const { clientX: x, clientY: y } = event.touches[0];
@@ -275,7 +321,7 @@ function onSwipe(area, move) {
     const dx = clientX - start.x;
     const dy = clientY - start.y;
     start = null;
-    if (Math.abs(dx) > 50 && Math.abs(dx) > 2 * Math.abs(dy)) move(dx < 0 ? 1 : -1);
+    if (Math.abs(dx) > 50 && Math.abs(dx) > 2 * Math.abs(dy)) action();
   }, { passive: true });
   area.addEventListener('touchcancel', () => { start = null; });
 }
