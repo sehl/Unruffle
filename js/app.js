@@ -3,7 +3,7 @@ import {
   MAX_ACTION, MAX_SAY, listCards, deleteCard, putCards, readBackup, planImport, exportCards,
 } from './mycards.js';
 
-const VERSION = '1.0.0'; // Keep the same as VERSION in sw.js.
+const VERSION = '1.0.1'; // Keep the same as VERSION in sw.js.
 const PHASE_MS = 4000;
 const LOCKED_MS = PHASE_MS * 4 * 2;
 const PHASES = ['Breathe in', 'Hold', 'Breathe out', 'Hold'];

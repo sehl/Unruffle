@@ -42,7 +42,7 @@ In the repository's Settings, open Pages, choose "Deploy from a branch", then `m
 
 ## Icons
 
-There are no app icons yet. When they are ready, put them in `icons/`, list them under `icons` in `manifest.webmanifest`, add an `apple-touch-icon` link to `index.html`, and add the files to `FILES` in `sw.js`.
+The app icons are in `icons/`: `apple-touch-icon.png` (180 px) for iPhone and iPad, and `icon-192.png` and `icon-512.png` for the manifest. To change the icon, replace all three at the same sizes and raise `VERSION` as described above.
 
 ## Parents' own cards
 
