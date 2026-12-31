@@ -1,6 +1,6 @@
 // Change VERSION here and in js/app.js whenever any app file other than
 // data/content.json changes. Content changes are picked up without it.
-const VERSION = '1.1.2';
+const VERSION = '1.1.3';
 const PREFIX = 'unruffle-';
 const CACHE = `${PREFIX}v${VERSION}`;
 const CONTENT = 'data/content.json';
